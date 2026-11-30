@@ -1,3 +1,4 @@
+
 export default function About() {
   return (
     <section
@@ -30,8 +31,8 @@ export default function About() {
               <p className="text-[var(--muted)] leading-relaxed">
                 Sou um desenvolvedor Full Stack empenhado em criar soluções
                 digitais modernas, funcionais e criativas. Com experiência em
-                Next.js, PHP, JAVA, React, Rust e .NET, busco transformar ideias em produtos
-                que impactem positivamente a vida das pessoas.
+                Next.js, PHP, JAVA, React, Rust e .NET, busco transformar ideias
+                em produtos que impactem positivamente a vida das pessoas.
                 Possuo habilidades em desenvolvimento web, design de interfaces
                 e integração de sistemas, sempre buscando aprender novas
                 tecnologias e aprimorar minhas competências.
@@ -40,159 +41,205 @@ export default function About() {
           </div>
 
           {/* FORMAÇÃO ACADÊMICA */}
-          <div className="w-full mt-12">
-            <div className="flex flex-wrap justify-center gap-5">
+          <div className="w-full mt-10">
+     
+            {/* TÍTULO FORMAÇÃO ACADÊMICA */}
+            <div className="flex items-center gap-4 mb-6">
+              <div className="flex-1 h-px bg-[var(--border)]"></div>
+
+              <div className="text-center">
+                <h3 className="text-xl md:text-2xl font-bold text-[var(--foreground)]">
+                  Formação Acadêmica
+                </h3>
+                <p className="text-xs text-[var(--muted)] mt-1">
+                  Minha trajetória de aprendizado e evolução
+                </p>
+              </div>
+
+              <div className="flex-1 h-px bg-[var(--border)]"></div>
+            </div>
+
+            <div className="
+              grid
+              grid-cols-1
+              sm:grid-cols-2
+              lg:grid-cols-4
+              gap-4
+            ">
 
               {/* IFMG */}
               <div className="
-                w-full sm:w-[calc(50%-10px)] lg:w-[calc(33.333%-14px)]
+                w-full
                 bg-[var(--surface)]
                 border border-[var(--border)]
                 shadow-[0_4px_20px_var(--shadow)]
-                rounded-xl p-6
+                rounded-xl
+                p-4
                 hover:-translate-y-1
                 transition-all duration-300
               ">
-                <div className="flex items-center gap-4 mb-4">
-                  <div className="w-12 h-12 shrink-0 rounded-lg bg-[var(--background-secondary)] flex items-center justify-center">
+                <div className="flex items-center gap-3 mb-3">
+                  <div className="w-10 h-10 shrink-0 rounded-lg bg-[var(--background-secondary)] flex items-center justify-center">
                     <img
                       src="/instituicoes/ifmg.png"
                       alt="IFMG"
-                      className="w-9 h-9 object-contain"
+                      className="w-8 h-8 object-contain"
                     />
                   </div>
 
-                  <h4 className="font-semibold text-[var(--foreground)]">
+                  <h4 className="font-semibold text-sm text-[var(--foreground)]">
                     Instituto Federal Minas Gerais
                   </h4>
                 </div>
 
-                <p className="text-[var(--foreground)] font-medium">
+                <p className="text-sm text-[var(--foreground)] font-medium mb-2">
                   Sistemas de Informação
                 </p>
 
-                <span className="bg-[var(--accent)] text-[var(--background)] text-xs font-bold px-2 py-1 rounded-full">
+                <span className="inline-block bg-[var(--accent)] text-[var(--background)] text-xs font-bold px-2 py-1 rounded-full">
                   Graduação
                 </span>
 
-                <p className="text-sm text-[var(--muted)] mt-3">
+                <p className="text-xs text-[var(--muted)] mt-2">
                   2026 – Atual
                 </p>
               </div>
 
               {/* DESCOMPLICA - MULTIPLATAFORMA */}
               <div className="
-                w-full sm:w-[calc(50%-10px)] lg:w-[calc(33.333%-14px)]
+                w-full
                 bg-[var(--surface)]
                 border border-[var(--border)]
                 shadow-[0_4px_20px_var(--shadow)]
-                rounded-xl p-6
+                rounded-xl
+                p-4
                 hover:-translate-y-1
                 transition-all duration-300
               ">
-                <div className="flex items-center gap-4 mb-4">
-                  <div className="w-12 h-12 shrink-0 rounded-lg bg-[var(--background-secondary)] flex items-center justify-center">
+                <div className="flex items-center gap-3 mb-3">
+                  <div className="w-10 h-10 shrink-0 rounded-lg bg-[var(--background-secondary)] flex items-center justify-center">
                     <img
                       src="/instituicoes/descomplica.png"
                       alt="Descomplica"
-                      className="w-9 h-9 object-contain"
+                      className="w-8 h-8 object-contain"
                     />
                   </div>
 
-                  <h4 className="font-semibold text-[var(--foreground)]">
+                  <h4 className="font-semibold text-sm text-[var(--foreground)]">
                     Descomplica
                   </h4>
                 </div>
 
-                <p className="text-[var(--foreground)] font-medium">
+                <p className="text-sm text-[var(--foreground)] font-medium mb-2">
                   Desenvolvimento de Aplicações Multiplataforma
                 </p>
 
-                <span className="bg-[var(--accent)] text-[var(--background)] text-xs font-bold px-2 py-1 rounded-full">
+                <span className="inline-block bg-[var(--accent)] text-[var(--background)] text-xs font-bold px-2 py-1 rounded-full">
                   Pós-Graduação
                 </span>
 
-                <p className="text-sm text-[var(--muted)] mt-3">
+                <p className="text-xs text-[var(--muted)] mt-2">
                   2024 – 2025
                 </p>
               </div>
 
               {/* DESCOMPLICA - ENGENHARIA */}
               <div className="
-                w-full sm:w-[calc(50%-10px)] lg:w-[calc(33.333%-14px)]
+                w-full
                 bg-[var(--surface)]
                 border border-[var(--border)]
                 shadow-[0_4px_20px_var(--shadow)]
-                rounded-xl p-6
+                rounded-xl
+                p-4
                 hover:-translate-y-1
                 transition-all duration-300
               ">
-                <div className="flex items-center gap-4 mb-4">
-                  <div className="w-12 h-12 shrink-0 rounded-lg bg-[var(--background-secondary)] flex items-center justify-center">
+                <div className="flex items-center gap-3 mb-3">
+                  <div className="w-10 h-10 shrink-0 rounded-lg bg-[var(--background-secondary)] flex items-center justify-center">
                     <img
                       src="/instituicoes/descomplica.png"
                       alt="Descomplica"
-                      className="w-9 h-9 object-contain"
+                      className="w-8 h-8 object-contain"
                     />
                   </div>
 
-                  <h4 className="font-semibold text-[var(--foreground)]">
+                  <h4 className="font-semibold text-sm text-[var(--foreground)]">
                     Descomplica
                   </h4>
                 </div>
 
-                <p className="text-[var(--foreground)] font-medium">
+                <p className="text-sm text-[var(--foreground)] font-medium mb-2">
                   Engenharia de Software
                 </p>
 
-                <span className="bg-[var(--accent)] text-[var(--background)] text-xs font-bold px-2 py-1 rounded-full">
+                <span className="inline-block bg-[var(--accent)] text-[var(--background)] text-xs font-bold px-2 py-1 rounded-full">
                   Pós-Graduação
                 </span>
 
-                <p className="text-sm text-[var(--muted)] mt-3">
+                <p className="text-xs text-[var(--muted)] mt-2">
                   2023 – 2024
                 </p>
               </div>
 
               {/* CRUZEIRO DO SUL */}
               <div className="
-                w-full sm:w-[calc(50%-10px)] lg:w-[calc(33.333%-14px)]
+                w-full
                 bg-[var(--surface)]
                 border border-[var(--border)]
                 shadow-[0_4px_20px_var(--shadow)]
-                rounded-xl p-6
+                rounded-xl
+                p-4
                 hover:-translate-y-1
                 transition-all duration-300
               ">
-                <div className="flex items-center gap-4 mb-4">
-                  <div className="w-12 h-12 shrink-0 rounded-lg bg-[var(--background-secondary)] flex items-center justify-center">
+                <div className="flex items-center gap-3 mb-3">
+                  <div className="w-10 h-10 shrink-0 rounded-lg bg-[var(--background-secondary)] flex items-center justify-center">
                     <img
                       src="/instituicoes/cruzeiro_do_sul.png"
                       alt="Cruzeiro do Sul"
-                      className="w-9 h-9 object-contain"
+                      className="w-8 h-8 object-contain"
                     />
                   </div>
 
-                  <h4 className="font-semibold text-[var(--foreground)]">
+                  <h4 className="font-semibold text-sm text-[var(--foreground)]">
                     Cruzeiro do Sul
                   </h4>
                 </div>
 
-                <p className="text-[var(--foreground)] font-medium">
+                <p className="text-sm text-[var(--foreground)] font-medium mb-2">
                   Análise e Desenvolvimento de Sistemas
                 </p>
 
-                <span className="bg-[var(--accent)] text-[var(--background)] text-xs font-bold px-2 py-1 rounded-full">
+                <span className="inline-block bg-[var(--accent)] text-[var(--background)] text-xs font-bold px-2 py-1 rounded-full">
                   Graduação
                 </span>
 
-                <p className="text-sm text-[var(--muted)] mt-3">
+                <p className="text-xs text-[var(--muted)] mt-2">
                   2021 – 2023
                 </p>
               </div>
-
             </div>
           </div>
+
+          {/* EXPERIÊNCIA PROFISSIONAL */}
+          <div className="w-full mt-10">
+            {/* TÍTULO EXPERIÊNCIA PROFISSIONAL */}
+            <div className="flex items-center gap-4 mb-6">
+              <div className="flex-1 h-px bg-[var(--border)]"></div>
+              <div className="text-center">
+                <h3 className="text-xl md:text-2xl font-bold text-[var(--foreground)]">
+                  Experiência Profissional
+                </h3>
+                <p className="text-xs text-[var(--muted)] mt-1">
+                  Minha jornada no mercado de trabalho
+                </p>
+              </div>
+              <div className="flex-1 h-px bg-[var(--border)]"></div>
+            </div>
+          </div>
+
+          {/* CARDS DE EXPERIÊNCIA PROFISSIONAL */}
+          
 
         </div>
       </div>
