@@ -16,14 +16,14 @@ const contacts = [
     name: "LinkedIn",
     description: "Vamos nos conectar profissionalmente.",
     icon: <FaLinkedin />,
-    link: "https://www.linkedin.com/in/",
+    link: "https://www.linkedin.com/in/20pedrohr",
     label: "Acessar LinkedIn",
   },
   {
     name: "GitHub",
     description: "Confira meus projetos e códigos.",
     icon: <SiGithub />,
-    link: "https://github.com/",
+    link: "https://github.com/20pedroh",
     label: "Acessar GitHub",
   },
 ];
