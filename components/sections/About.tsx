@@ -67,11 +67,15 @@ export default function About() {
               sm:grid-cols-2
               lg:grid-cols-4
               gap-4
+              items-stretch
             ">
               <ScrollReveal>
               {/* IFMG */}
                 <div className="
                   w-full
+                  h-full
+                  flex
+                  flex-col
                   bg-[var(--surface)]
                   border border-[var(--border)]
                   shadow-[0_4px_20px_var(--shadow)]
@@ -94,11 +98,11 @@ export default function About() {
                     </h4>
                   </div>
 
-                  <p className="text-sm text-[var(--foreground)] font-medium mb-2">
+                  <p className="text-sm text-[var(--foreground)] font-medium mb-2 min-h-[50px]">
                     Sistemas de Informação
                   </p>
 
-                  <span className="inline-block bg-[var(--accent)] text-[var(--background)] text-xs font-bold px-2 py-1 rounded-full">
+                  <span className="inline-block self-start bg-[var(--accent)] text-[var(--background)] text-xs font-bold px-2 py-1 rounded-full">
                     Graduação
                   </span>
 
@@ -112,6 +116,9 @@ export default function About() {
               {/* DESCOMPLICA - MULTIPLATAFORMA */}
                 <div className="
                   w-full
+                  h-full
+                  flex
+                  flex-col
                   bg-[var(--surface)]
                   border border-[var(--border)]
                   shadow-[0_4px_20px_var(--shadow)]
@@ -134,11 +141,11 @@ export default function About() {
                     </h4>
                   </div>
 
-                  <p className="text-sm text-[var(--foreground)] font-medium mb-2">
+                  <p className="text-sm text-[var(--foreground)] font-medium mb-2 min-h-[50px]">
                     Desenvolvimento de Aplicações Multiplataforma
                   </p>
 
-                  <span className="inline-block bg-[var(--accent)] text-[var(--background)] text-xs font-bold px-2 py-1 rounded-full">
+                  <span className="inline-block self-start bg-[var(--accent)] text-[var(--background)] text-xs font-bold px-2 py-1 rounded-full">
                     Pós-Graduação
                   </span>
 
@@ -152,6 +159,9 @@ export default function About() {
               {/* DESCOMPLICA - ENGENHARIA */}
                 <div className="
                   w-full
+                  h-full
+                  flex
+                  flex-col
                   bg-[var(--surface)]
                   border border-[var(--border)]
                   shadow-[0_4px_20px_var(--shadow)]
@@ -174,11 +184,11 @@ export default function About() {
                     </h4>
                   </div>
 
-                  <p className="text-sm text-[var(--foreground)] font-medium mb-2">
+                  <p className="text-sm text-[var(--foreground)] font-medium mb-2 min-h-[50px]">
                     Engenharia de Software
                   </p>
 
-                  <span className="inline-block bg-[var(--accent)] text-[var(--background)] text-xs font-bold px-2 py-1 rounded-full">
+                  <span className="inline-block self-start bg-[var(--accent)] text-[var(--background)] text-xs font-bold px-2 py-1 rounded-full">
                     Pós-Graduação
                   </span>
 
@@ -192,6 +202,9 @@ export default function About() {
               {/* CRUZEIRO DO SUL */}
                 <div className="
                   w-full
+                  h-full
+                  flex
+                  flex-col
                   bg-[var(--surface)]
                   border border-[var(--border)]
                   shadow-[0_4px_20px_var(--shadow)]
@@ -214,11 +227,11 @@ export default function About() {
                     </h4>
                   </div>
 
-                  <p className="text-sm text-[var(--foreground)] font-medium mb-2">
+                  <p className="text-sm text-[var(--foreground)] font-medium mb-2 min-h-[50px]">
                     Análise e Desenvolvimento de Sistemas
                   </p>
 
-                  <span className="inline-block bg-[var(--accent)] text-[var(--background)] text-xs font-bold px-2 py-1 rounded-full">
+                  <span className="inline-block self-start bg-[var(--accent)] text-[var(--background)] text-xs font-bold px-2 py-1 rounded-full">
                     Graduação
                   </span>
 
